@@ -1,4 +1,5 @@
 [![Live Demo](https://img.shields.io/badge/demo-live%20on%20GitHub%20Pages-brightgreen)](https://msizi-mlaba.github.io/travel_recommodation/)
+
 # TravelBloom — Travel Recommendation Web App
 
 A responsive front-end travel recommendation web application that lets users browse and search destinations, view recommendations dynamically from a local JSON dataset, and navigate across informational pages.
